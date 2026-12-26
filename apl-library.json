@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_immaterial",
+  "package": "sphinx-immaterial",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_immaterial للغة APL",
+  "description": "مكتبة sphinx_immaterial للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_immaterial.",
+  "entry": "sphinx_immaterial_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-immaterial"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_immaterial"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_immaterial"
+}
